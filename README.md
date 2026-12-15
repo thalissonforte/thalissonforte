@@ -16,7 +16,7 @@ that integrates exchanges and liquidity providers such as **NASDAQ, NYSE, CME, B
 - Exploring AI-assisted development with LLM agents
 
 ### Featured projects
-- **[Constância Estudos](https://www.constanciaestudos.com.br)**: SaaS that helps Brazilian students build a daily study habit, with streaks, a study timer, study cycles, statistics and an anonymous ranking
+- **Constância Estudos**: SaaS that helps Brazilian students build a daily study habit, with streaks, a study timer, study cycles, statistics and an anonymous ranking
   - **Stack:** TypeScript monorepo (Turborepo) · Next.js 16 + React 19 + TanStack Query · NestJS 11 · PostgreSQL (Neon) + Prisma
   - **Engineering:** Clean Architecture backend · JWT auth with server-side revocation and passwordless email login · Zod validation and rate limiting · scheduled jobs with GitHub Actions redundancy and heartbeat alerts · Sentry · Jest
   - **Product:** LGPD compliance (data export, account deletion, consent) · deployed on Cloudflare + Render + Neon
